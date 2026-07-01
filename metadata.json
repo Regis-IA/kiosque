@@ -1,0 +1,6 @@
+{
+  "name": "Kiosque des Boissons Historiques",
+  "description": "Site vitrine et de commande de boissons de grandes marques historiques mondiales.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
